@@ -68,7 +68,6 @@ Source documentation, download instructions, transformations, and attribution re
 ```text
 ├── docs/
 │   ├── DATA_AUDIT.md
-│   ├── EXECUTION_VERIFICATION.md
 │   ├── Financial_Cycles_Stata_Code_Sample.tex
 │   ├── LITERATURE_NOTES.md
 │   ├── OUTPUT_REVIEW.md
