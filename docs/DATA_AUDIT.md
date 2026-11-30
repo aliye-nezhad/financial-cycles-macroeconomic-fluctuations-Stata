@@ -134,7 +134,8 @@ The WDI GDP-growth series used here is not replaced with Irish GNI*. The baselin
 - [x] Baseline regression results and the pandemic, missing-inflation and control-variable sensitivities reviewed.
 - [x] Linear influence sensitivities excluding Ireland, Luxembourg and both jointly executed.
 - [x] Asymmetric regression re-estimated after excluding Ireland, Luxembourg and both jointly; slope-equality tests remain statistically significant.
-- [x] Review all fourteen generated PNG figures for numerical alignment, legibility and separation of the outputs; no substantive defect found. [ ] Add the selected figures to GitHub and complete the final publication package.
+- [x] Review all fourteen generated PNG figures for numerical alignment, legibility and separation of the outputs; no substantive defect found.
+- [x] Add the selected figures to GitHub and complete the final publication package.
 - [x] Wild cluster bootstrap inference for the matched-sample denominator-component model completed with 9,999 Rademacher replications across 43 country clusters; see [docs/RESULTS.md](RESULTS.md).
 - [x] Credit-numerator versus GDP-denominator sensitivity investigated; source alignment and the numerator-denominator identity passed the checks recorded in docs/RESULTS.md.
 
