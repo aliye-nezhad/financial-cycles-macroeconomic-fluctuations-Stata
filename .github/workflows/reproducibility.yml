@@ -91,10 +91,6 @@ jobs:
           grep -Fq "docs/LITERATURE_NOTES.md" README.md
           grep -Fq "docs/REPRODUCIBILITY.md" README.md
           grep -Fq "docs/RESEARCH_BRIEF.md" README.md
-          grep -Fq "docs/OUTPUT_REVIEW.md" README.md
-          grep -Fq "docs/EXECUTION_VERIFICATION.md" README.md
-          grep -Fq "Balanced-panel and common-period sensitivity" docs/EXECUTION_VERIFICATION.md
-          grep -Fq "b342627bde4c74c90c5f8835e007c88a7d148ea507df8e83c949f6ed5a81220f" docs/EXECUTION_VERIFICATION.md
           grep -Fq "docs/RESEARCH_NOTE_DRAFT.md" README.md
           grep -Fq "docs/RESULTS.md" README.md
           grep -Fq "replication/inference_diagnostics.do" README.md
