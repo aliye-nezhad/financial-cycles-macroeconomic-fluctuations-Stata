@@ -46,8 +46,6 @@ jobs:
             docs/DATA_AUDIT.md \
             docs/RESEARCH_DESIGN.md \
             docs/RESEARCH_BRIEF.md \
-            docs/OUTPUT_REVIEW.md \
-            docs/EXECUTION_VERIFICATION.md \
             docs/LITERATURE_NOTES.md \
             docs/REPRODUCIBILITY.md \
             docs/RESEARCH_NOTE_DRAFT.md \
